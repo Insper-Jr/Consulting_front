@@ -193,10 +193,10 @@ interface LegalLinkItem {
 }
 
 const contacts: ContactItem[] = [
-  { label: "pedrodp@insperjr.com", href: "mailto:pedrodp@insperjr.com", icon: icons.email },
+  { label: "marcellacanozo@insperjr.com", href: "mailto:marcellacanozo@insperjr.com", icon: icons.email },
   { label: "LinkedIn", href: "https://br.linkedin.com/company/insper-jr-consulting", icon: icons.linkedin },
   { label: "Instagram", href: "https://www.instagram.com/insperjr", icon: icons.instagram },
-  { label: "(11) 99898-3364", href: "https://api.whatsapp.com/send/?phone=5511998983364&text&type=phone_number&app_absent=0", icon: icons.whatsapp },
+  { label: "(15) 98830-2300", href: "https://api.whatsapp.com/send/?phone=5515988302300&text&type=phone_number&app_absent=0", icon: icons.whatsapp },
 ];
 
 export default function Footer(): React.ReactElement {

@@ -37,7 +37,7 @@ const WhatsAppWidget = () => {
 
     const message = t("shared.wppButton.prefilledMessage", { name: formData.name, message: formData.message });
 
-    const whatsappURL = `https://api.whatsapp.com/send?phone=5511998983364&text=${encodeURIComponent(message)}`;
+    const whatsappURL = `https://api.whatsapp.com/send?phone=5515988302300&text=${encodeURIComponent(message)}`;
     window.open(whatsappURL, "_blank");
     setIsOpen(!isOpen);
     setFormData({ name: "", message: "" });
